@@ -16,7 +16,7 @@ with a focus on clean, maintainable code organization.
 
 ## 📱 Projects
 
-### [lazz_app](https://github.com/ramzy-hallak/lazz_app)
+### [laza_app](https://github.com/ramzy-hallak/lazz_app)
 A Flutter e-commerce app with secure login, category filtering, debounced instant search,
 advanced filters, and a full shopping cart.
 Built with Feature-First Architecture, Bloc/Cubit, Dio, GetIt, and RxDart.
