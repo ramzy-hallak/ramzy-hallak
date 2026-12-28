@@ -28,10 +28,6 @@ with a focus on clean, maintainable code organization.
 Flutter coastal hotel and chalet booking platform for Latakia and Tartous,
 with relational database design (ERD and Sequence Diagrams).
 
-### [Bookly_app](https://github.com/ramzy-hallak/Bookly_app)
-A Flutter book store app with Clean Architecture and Cubit, fetching real books
-from the Google Books API, Hive offline caching, infinite pagination, and shimmer loading.
-
 ### [sooq_app](https://github.com/ramzy-hallak/sooq_app)
 A Flutter marketplace app for browsing categories and products.
 Built with Clean Architecture, Cubit, Dio, fpdart, and Arabic RTL localization.
@@ -40,6 +36,10 @@ Built with Clean Architecture, Cubit, Dio, fpdart, and Arabic RTL localization.
 A Flutter e-commerce app with secure login, category filtering, debounced instant search,
 advanced filters, and a full shopping cart.
 Built with Feature-First Architecture, Bloc/Cubit, Dio, GetIt, and RxDart.
+
+### [Bookly_app](https://github.com/ramzy-hallak/Bookly_app)
+A Flutter book store app with Clean Architecture and Cubit, fetching real books
+from the Google Books API, Hive offline caching, infinite pagination, and shimmer loading.
 
 ## 📫 Contact
 
