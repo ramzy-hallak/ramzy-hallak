@@ -30,27 +30,22 @@ with a focus on clean, maintainable code organization.
 
 ## 📱 Projects
 
-### Coastal Stay (Graduation Project — 96%)
-Flutter coastal hotel and chalet booking platform for Latakia and Tartous,
-with relational database design (ERD and Sequence Diagrams).
-
-### [sooq_app](https://github.com/ramzy-hallak/sooq_app)
-A Flutter marketplace app for browsing categories and products.
-Built with Clean Architecture, Cubit, Dio, fpdart, and Arabic RTL localization.
-
-### [laza_app](https://github.com/ramzy-hallak/laza_app)
-A Flutter e-commerce app with secure login, category filtering, debounced instant search,
-advanced filters, and a full shopping cart.
-Built with Feature-First Architecture, Bloc/Cubit, Dio, GetIt, and RxDart.
-
-### [Bookly_app](https://github.com/ramzy-hallak/Bookly_app)
-A Flutter book store app with Clean Architecture and Cubit, fetching real books
-from the Google Books API, Hive offline caching, infinite pagination, and shimmer loading.
+| Project | Description | Highlights |
+|---|---|---|
+| **Coastal Stay** (Graduation Project — 96%) | Coastal hotel & chalet booking for Latakia and Tartous | Flutter, relational DB design, ERD, Sequence Diagrams |
+| **[sooq_app](https://github.com/ramzy-hallak/sooq_app)** | Marketplace for categories and products | Clean Architecture, Cubit, Dio, fpdart, Arabic RTL, 18 tests |
+| **[laza_app](https://github.com/ramzy-hallak/laza_app)** | E-commerce with login, search, filters, cart | Feature-First, Bloc/Cubit, Dio, GetIt, RxDart |
+| **[Bookly_app](https://github.com/ramzy-hallak/Bookly_app)** | Book store with real Google Books data | Clean Architecture, Cubit, Hive caching, pagination, shimmer |
 
 ## 🎯 Currently
 
 - Building real client features as a Flutter intern at Devmmnd
 - Open to Junior Flutter / Software Engineering roles — ready to relocate
+
+## 🌐 Languages
+
+- Arabic — Native
+- English — Advanced
 
 ## 📫 Contact
 
