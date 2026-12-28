@@ -47,6 +47,11 @@ with a focus on clean, maintainable code organization.
 - Arabic — Native
 - English — Advanced
 
+## 📊 GitHub Stats
+
+![Ramzy's GitHub stats](https://github-readme-stats.vercel.app/api?username=ramzy-hallak&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramzy-hallak&layout=compact&theme=tokyonight)
+
 ## 📫 Contact
 
 - GitHub: [@ramzy-hallak](https://github.com/ramzy-hallak)
