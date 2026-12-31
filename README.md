@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./welcome_banner_animated.svg" alt="Mohmad Ramzy Hallak — Junior Flutter Developer" width="100%" />
+  <img src="./welcome_banner_live.svg" alt="Mohmad Ramzy Hallak — Junior Flutter Developer" width="100%" />
 </div>
 
 <p align="center">
