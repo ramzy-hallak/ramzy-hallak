@@ -117,3 +117,24 @@ Products and realtime chat app for a bridal boutique: Google Sign-In with Fireba
 **Bachelor of Informatics Engineering — Al-Shahbaa Private University** (September 2026) · Graduation project grade: 96%
 
 Arabic: Native · English: Advanced
+
+<details>
+  <summary><strong>Open repository and language statistics</strong></summary>
+  <br />
+  <div align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramzy-hallak&theme=github_dark" width="49%" alt="Ramzy's GitHub statistics" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramzy-hallak&theme=github_dark" width="49%" alt="Repositories by language" />
+  </div>
+</details>
+
+<br />
+
+<a href="mailto:ramzyhalak635@gmail.com">
+  <img src="./assets/footer.svg" alt="Contact Mohmad Ramzy Hallak" width="100%" />
+</a>
+
+<p align="center">
+  <a href="mailto:ramzyhalak635@gmail.com"><strong>Start a conversation</strong></a>
+</p>
+
+<p align="center"><sub>Designed as a living engineering portfolio · Built with Markdown, SVG, and real product work</sub></p>
