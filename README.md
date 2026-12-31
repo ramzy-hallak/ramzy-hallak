@@ -18,11 +18,14 @@
 
 <table>
   <tr>
-    <td width="100%" valign="middle">
+    <td width="66%" valign="middle">
       <h2>Clean architecture.<br />Real client work.</h2>
       <p>I am a Junior Flutter developer and Informatics Engineering graduate (2026), currently a Flutter Developer Intern at <strong>Devmmnd</strong> working on real client projects and the Matra7 student-housing app within the company GitHub organization.</p>
       <p>My work spans realtime chat, push notifications, marketplaces, and booking platforms. I specialize in feature-first Clean Architecture, Bloc/Cubit, typed failures with fpdart, and Arabic RTL experiences.</p>
       <p><strong>Based in Aleppo, Syria · Open to relocation to the UAE from February 2027</strong></p>
+    </td>
+    <td width="34%" align="center" valign="middle">
+      <img src="https://github.com/ramzy-hallak.png" alt="Mohmad Ramzy Hallak" width="250" />
     </td>
   </tr>
 </table>
