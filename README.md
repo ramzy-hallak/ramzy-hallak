@@ -1,46 +1,117 @@
-# Hi, I'm Ramzy Hallak 👋
+<div align="center">
+  <h1>Mohmad Ramzy Hallak</h1>
+  <p><strong>Junior Flutter Developer · Informatics Engineer</strong></p>
+</div>
 
-**Junior Flutter Developer** | Informatics Engineering Graduate | Aleppo, Syria
-Open to relocation to the UAE from February 2027
+<p align="center">
+  <a href="#01--selected-work"><img src="https://img.shields.io/badge/Selected_Work-0B1220?style=flat-square&logo=flutter&logoColor=67E8F9" alt="Selected work" /></a>
+  <a href="#02--engineering-system"><img src="https://img.shields.io/badge/Engineering_System-0B1220?style=flat-square&logo=diagramsdotnet&logoColor=34D399" alt="Engineering system" /></a>
+  <a href="#03--technical-toolkit"><img src="https://img.shields.io/badge/Technical_Toolkit-0B1220?style=flat-square&logo=dart&logoColor=67E8F9" alt="Technical toolkit" /></a>
+  <a href="#04--experience"><img src="https://img.shields.io/badge/Experience-0B1220?style=flat-square&logo=readthedocs&logoColor=C084FC" alt="Experience" /></a>
+</p>
 
-I build modern, practical mobile apps with Flutter and Dart, with a focus on Clean Architecture, realtime features, and Arabic RTL experiences.
+<p align="center">
+  <a href="mailto:ramzyhalak635@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=67E8F9" alt="Email Ramzy" /></a>
+  <a href="https://github.com/ramzy-hallak"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Ramzy on GitHub" /></a>
+</p>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-4CAF50?style=flat)
+<br />
 
-## 💼 Experience
+<table>
+  <tr>
+    <td width="100%" valign="middle">
+      <h2>Clean architecture.<br />Real client work.</h2>
+      <p>I am a Junior Flutter developer and Informatics Engineering graduate (2026), currently a Flutter Developer Intern at <strong>Devmmnd</strong> working on real client projects and the Matra7 student-housing app within the company GitHub organization.</p>
+      <p>My work spans realtime chat, push notifications, marketplaces, and booking platforms. I specialize in feature-first Clean Architecture, Bloc/Cubit, typed failures with fpdart, and Arabic RTL experiences.</p>
+      <p><strong>Based in Aleppo, Syria · Open to relocation to the UAE from February 2027</strong></p>
+    </td>
+  </tr>
+</table>
 
-- **Flutter Developer Intern — [Devmmnd](https://devmmnd.com/)** (Nov 2026 – Present): 3-month internship on real client projects — voice-rooms app (UI & testing), car-showroom app (UI & Hive caching), and Matra7 student-housing app within the company GitHub organization.
+<p align="center">
+  <img src="https://img.shields.io/badge/GRADUATION_PROJECT-96%25-0B1220?style=for-the-badge&labelColor=111827&color=0B1220" alt="Graduation project 96%" />
+  <img src="https://img.shields.io/badge/5_APPS-BUILT_WITH_FLUTTER-0B1220?style=for-the-badge&labelColor=111827&color=0B1220" alt="5 Flutter apps" />
+  <img src="https://img.shields.io/badge/REALTIME-SUPABASE_%2B_FIREBASE-0B1220?style=for-the-badge&labelColor=111827&color=0B1220" alt="Supabase and Firebase" />
+</p>
 
-## 🛠 Skills
+---
 
-- **Languages & Frameworks:** Dart, Flutter
-- **Architecture:** Clean Architecture, Feature-First structure
-- **State management:** flutter_bloc (Bloc & Cubit)
-- **Backend & Realtime:** Supabase (PostgreSQL, Realtime Chat, Storage, Row Level Security), Firebase (Authentication, Google Sign-In, Cloud Messaging Push Notifications, Edge Functions), SQL
-- **Networking:** REST APIs, Dio
-- **Local storage:** Hive, Shared Preferences
-- **Dependency injection:** GetIt
-- **Error handling:** fpdart / dartz (Either/Failure)
-- **Navigation:** go_router
-- **Testing:** Unit & widget tests
-- **Localization:** Arabic (RTL) / English
+## 01 / Selected work
 
-## 📱 Projects
+<p><sub>REAL PROJECTS · CLEAN ARCHITECTURE · REALTIME FEATURES</sub></p>
 
-| Project | Description | Highlights |
-|---|---|---|
-| **[zahrat_fashion](https://github.com/ramzy-hallak/zahrat_fashion)** | Products & chat app for a bridal boutique | Google Sign-In, Supabase Realtime chat, Firebase push notifications, admin product management, favorites, Arabic/English, dark mode |
-| **Coastal Stay** (Graduation Project — 96%) | Coastal hotel & chalet booking for Latakia and Tartous | Flutter, relational DB design, ERD, Sequence Diagrams |
-| **[sooq_app](https://github.com/ramzy-hallak/sooq_app)** | Marketplace for categories and products | Clean Architecture, Cubit, Dio, fpdart, Arabic RTL, 28 tests |
-| **[laza_app](https://github.com/ramzy-hallak/laza_app)** | E-commerce app | Auth, debounced search, cart with CartBloc, GetIt |
-| **[Bookly_app](https://github.com/ramzy-hallak/Bookly_app)** | Book store with Google Books API | Hive offline caching, pagination, shimmer loading, go_router |
+### Zahrat Fashion — Products & Chat
+Products and realtime chat app for a bridal boutique: Google Sign-In with Firebase Authentication, Supabase PostgreSQL with Row Level Security, Realtime chat per product, Firebase Cloud Messaging push notifications via Edge Functions, admin product management with image upload to Supabase Storage, favorites, unread counts, Arabic/English, and dark mode.
 
-## 📫 Contact
+`Flutter` · `Cubit` · `Supabase` · `PostgreSQL` · `Firebase Auth` · `FCM` · `Clean Architecture`
 
-- Email: ramzyhalak635@gmail.com
-- GitHub: [ramzy-hallak](https://github.com/ramzy-hallak)
+**[View repository →](https://github.com/ramzy-hallak/zahrat_fashion)**
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Sooq App</h3>
+      <p>Marketplace for categories and products with Clean Architecture, Cubit, Dio, fpdart Either/Failure, Arabic RTL localization, and 28 unit/widget tests.</p>
+      <p><a href="https://github.com/ramzy-hallak/sooq_app"><strong>GitHub →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Bookly App</h3>
+      <p>Book store fetching real data from Google Books API, Hive offline caching, infinite pagination, shimmer loading, and go_router navigation.</p>
+      <p><a href="https://github.com/ramzy-hallak/Bookly_app"><strong>GitHub →</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Laza App</h3>
+      <p>E-commerce app with secure login, debounced instant search, advanced filters, and an interactive cart with event-driven CartBloc.</p>
+      <p><a href="https://github.com/ramzy-hallak/laza_app"><strong>GitHub →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Coastal Stay</h3>
+      <p>Graduation project (96%): coastal hotel and chalet booking platform for Latakia and Tartous, with relational database design, ERD, and sequence diagrams.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 02 / Engineering system
+
+- **Feature-first Clean Architecture:** every feature split into `data`, `domain`, and `presentation`, with entities, repository contracts, and use cases in domain.
+- **Typed failures:** `Either<Failure, T>` with fpdart/dartz instead of throwing across layers.
+- **State management:** Bloc/Cubit with immutable states and reactive UI feedback.
+- **Realtime & backend:** Supabase Realtime channels, PostgreSQL with RLS policies, Firebase Authentication and Cloud Messaging.
+- **Offline-first data:** Hive caching behind repositories for fast startup and offline reading.
+- **Testing:** unit and widget tests covering cubits, repositories, and models.
+
+---
+
+## 03 / Technical toolkit
+
+| Area | Tools |
+|---|---|
+| Languages & frameworks | Dart, Flutter |
+| Architecture | Clean Architecture, Feature-First |
+| State management | flutter_bloc (Bloc & Cubit), RxDart |
+| Backend & realtime | Supabase (PostgreSQL, Realtime Chat, Storage, RLS), Firebase (Authentication, Google Sign-In, Cloud Messaging, Edge Functions), SQL |
+| Networking | REST APIs, Dio, JSON |
+| Local storage | Hive, Shared Preferences |
+| Dependency injection | GetIt |
+| Error handling | fpdart / dartz (Either/Failure), Equatable |
+| Navigation | go_router |
+| Testing & tools | Unit & widget tests, Git, GitHub, FVM |
+| Localization | Arabic (RTL) / English |
+
+---
+
+## 04 / Experience
+
+- **Flutter Developer Intern — Devmmnd** (Nov 2026 – Present): real client projects — voice-rooms app (UI & testing), car-showroom app (UI & Hive caching), products-and-chat app approved by trainer review, and Matra7 student-housing app in the company organization.
+- **Digital Presence Manager — Zahrat Al Earus Fashion**, Aleppo: Instagram presence and visual assets for a bridal boutique.
+- **Manager — Baghdad Institute for Development & Training** (2020 – 2023): institute operations, schedules, staff, and trainees.
+
+## Education
+
+**Bachelor of Informatics Engineering — Al-Shahbaa Private University** (September 2026) · Graduation project grade: 96%
+
+Arabic: Native · English: Advanced
