@@ -1,17 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111827"/>
-    </linearGradient>
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#34D399"/>
+      <stop offset="0" stop-color="#050B14"/><stop offset="0.6" stop-color="#0B1220"/><stop offset="1" stop-color="#063B36"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="360" fill="url(#bg)"/>
-  <circle cx="1050" cy="60" r="180" fill="#67E8F9" opacity="0.08"/>
-  <circle cx="1120" cy="320" r="140" fill="#34D399" opacity="0.08"/>
-  <text x="70" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF">Mohmad Ramzy Hallak</text>
-  <text x="70" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="url(#acc)">Junior Flutter Developer · Informatics Engineer</text>
-  <text x="70" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#CBD5E1">Clean Architecture · Supabase Realtime · Firebase · Arabic RTL</text>
-  <rect x="70" y="275" width="300" height="6" rx="3" fill="url(#acc)"/>
+  <rect x="4" y="4" width="1192" height="512" rx="28" fill="url(#bg)" stroke="#1E293B"/>
+  <circle cx="42" cy="48" r="7" fill="#34D399"/>
+  <rect x="90" y="62" width="270" height="38" rx="19" fill="#06231F" stroke="#14532D"/>
+  <text x="225" y="87" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" letter-spacing="3" fill="#6EE7B7">OPEN TO RELOCATION</text>
+  <text x="88" y="175" font-family="Segoe UI, Arial" font-size="64" font-weight="800" fill="#FFFFFF">Mohmad Ramzy Hallak</text>
+  <text x="90" y="222" font-family="Segoe UI, Arial" font-size="30" font-weight="700" fill="#2DD4BF">Junior Flutter Developer · Informatics Engineer</text>
+  <text x="90" y="282" font-family="Segoe UI, Arial" font-size="21" fill="#CBD5E1">I build Flutter apps with Clean Architecture, realtime chat,</text>
+  <text x="90" y="312" font-family="Segoe UI, Arial" font-size="21" fill="#CBD5E1">and push notifications that stay fast and maintainable_</text>
+  <text x="90" y="392" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#FFFFFF">96<tspan fill="#2DD4BF" font-size="22">%</tspan></text>
+  <text x="90" y="420" font-family="Segoe UI, Arial" font-size="13" letter-spacing="2" fill="#94A3B8">GRADUATION PROJECT</text>
+  <line x1="300" y1="360" x2="300" y2="425" stroke="#334155"/>
+  <text x="330" y="392" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#FFFFFF">5<tspan fill="#2DD4BF" font-size="22"> APPS</tspan></text>
+  <text x="330" y="420" font-family="Segoe UI, Arial" font-size="13" letter-spacing="2" fill="#94A3B8">BUILT WITH FLUTTER</text>
+  <line x1="540" y1="360" x2="540" y2="425" stroke="#334155"/>
+  <text x="570" y="392" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#FFFFFF">28<tspan fill="#2DD4BF" font-size="22"> TESTS</tspan></text>
+  <text x="570" y="420" font-family="Segoe UI, Arial" font-size="13" letter-spacing="2" fill="#94A3B8">UNIT + WIDGET</text>
+  <line x1="90" y1="462" x2="730" y2="462" stroke="#164E4A"/>
+  <text x="90" y="490" font-family="Segoe UI, Arial" font-size="14" letter-spacing="3" fill="#64748B">REALTIME CHAT · SUPABASE · FIREBASE · CLEAN ARCHITECTURE</text>
+  <rect x="790" y="62" width="350" height="400" rx="24" fill="#0F172A" opacity="0.85" stroke="#1E293B"/>
+  <rect x="815" y="88" width="300" height="42" rx="10" fill="#020617"/>
+  <circle cx="838" cy="109" r="6" fill="#F87171"/><circle cx="858" cy="109" r="6" fill="#FBBF24"/><circle cx="878" cy="109" r="6" fill="#34D399"/>
+  <text x="900" y="115" font-family="Consolas, monospace" font-size="14" fill="#64748B">mobile_system.architecture</text>
+  <circle cx="965" cy="285" r="95" fill="none" stroke="#155E63" stroke-dasharray="4 6"/>
+  <circle cx="965" cy="285" r="5" fill="#67E8F9"/>
+  <g font-family="Segoe UI, Arial" text-anchor="middle">
+    <rect x="885" y="168" width="160" height="58" rx="14" fill="#020617" stroke="#334155"/>
+    <text x="965" y="195" font-size="17" font-weight="800" fill="#FFFFFF">PRESENTATION</text>
+    <text x="965" y="215" font-size="13" fill="#67E8F9">Bloc · Cubit</text>
+    <rect x="815" y="262" width="130" height="58" rx="14" fill="#020617" stroke="#334155"/>
+    <text x="880" y="289" font-size="17" font-weight="800" fill="#FFFFFF">DOMAIN</text>
+    <text x="880" y="309" font-size="13" fill="#94A3B8">Use Cases</text>
+    <rect x="985" y="262" width="130" height="58" rx="14" fill="#020617" stroke="#334155"/>
+    <text x="1050" y="289" font-size="17" font-weight="800" fill="#FFFFFF">DATA</text>
+    <text x="1050" y="309" font-size="13" fill="#94A3B8">Repositories</text>
+    <rect x="895" y="352" width="140" height="58" rx="14" fill="#020617" stroke="#334155"/>
+    <text x="965" y="379" font-size="17" font-weight="800" fill="#FFFFFF">PLATFORM</text>
+    <text x="965" y="399" font-size="13" fill="#94A3B8">Android · iOS</text>
+  </g>
+  <text x="965" y="445" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" letter-spacing="4" fill="#64748B">CLEAN · SCALABLE · REALTIME</text>
 </svg>
