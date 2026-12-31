@@ -8,7 +8,7 @@
   <circle cx="42" cy="48" r="7" fill="#34D399"/>
   <rect x="90" y="62" width="270" height="38" rx="19" fill="#06231F" stroke="#14532D"/>
   <text x="225" y="87" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" letter-spacing="3" fill="#6EE7B7">OPEN TO RELOCATION</text>
-  <text x="88" y="175" font-family="Segoe UI, Arial" font-size="64" font-weight="800" fill="#FFFFFF">Mohmad Ramzy Hallak</text>
+  <text x="88" y="175" font-family="Segoe UI, Arial" font-size="52" font-weight="800" fill="#FFFFFF">Mohmad Ramzy Hallak</text>
   <text x="90" y="222" font-family="Segoe UI, Arial" font-size="30" font-weight="700" fill="#2DD4BF">Junior Flutter Developer · Informatics Engineer</text>
   <text x="90" y="282" font-family="Segoe UI, Arial" font-size="21" fill="#CBD5E1">I build Flutter apps with Clean Architecture, realtime chat,</text>
   <text x="90" y="312" font-family="Segoe UI, Arial" font-size="21" fill="#CBD5E1">and push notifications that stay fast and maintainable_</text>
