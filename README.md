@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>Mohmad Ramzy Hallak</h1>
-  <p><strong>Junior Flutter Developer · Informatics Engineer</strong></p>
+  <img src="./welcome_banner.svg?v=1" alt="Mohmad Ramzy Hallak — Junior Flutter Developer" width="100%" />
 </div>
 
 <p align="center">
